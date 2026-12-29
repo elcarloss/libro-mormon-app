@@ -1,0 +1,60 @@
+name: libro_mormon_app
+description: Aplicación móvil con escrituras del Libro de Mormón acompañadas de imágenes de inspiración SUD.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.5
+
+  # Networking
+  http: ^1.2.2
+
+  # Cache de imágenes
+  cached_network_image: ^3.4.1
+  flutter_cache_manager: ^3.4.1
+
+  # Internacionalización
+  intl: ^0.20.2
+
+  # Compartir contenido
+  share_plus: ^13.2.0
+
+  # Vista de imagen con zoom
+  photo_view: ^0.15.0
+
+  # URL launcher
+  url_launcher: ^6.3.0
+
+  # Utilidades
+  connectivity_plus: ^7.2.0
+  shimmer: ^3.0.0
+  pull_to_refresh: ^2.0.0
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/data/
